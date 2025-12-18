@@ -21,7 +21,11 @@ class MainActivity : AppCompatActivity() {
 
         val button = findViewById<Button>(R.id.buttonClick)
         button.setOnClickListener {
-            Toast.makeText(this, "Boom! You just won 1 Million Pesos", Toast.LENGTH_SHORT).show()
+            Toast.makeText(
+                this,
+                "Congratulations! You've discovered the entrance to the Batcave",
+                Toast.LENGTH_SHORT,
+            ).show()
         }
     }
 }
